@@ -1,0 +1,23 @@
+{
+  "name": "kimodo-motion-studio",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "prepare-data": "node train/prepare_data.js",
+    "teacher": "node train/precompute_teacher.js",
+    "train": "node train/train.js",
+    "evaluate": "node train/evaluate.js",
+    "acquire": "node train/acquire.js",
+    "export-adapter": "node train/export_adapter.js",
+    "merge-lora": "node train/merge_lora.js",
+    "cache-base": "node train/embedding_cache.js"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "fflate": "0.8.2",
+    "@tensorflow/tfjs": "4.22.0"
+  }
+}
