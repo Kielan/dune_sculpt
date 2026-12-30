@@ -1,0 +1,145 @@
+TAP version 13
+# Subtest: backend parity: routes, assets, vision transform, secrets and offline guards
+ok 1 - backend parity: routes, assets, vision transform, secrets and offline guards
+  ---
+  duration_ms: 1222.648018
+  type: 'test'
+  ...
+# Subtest: LoRA BA scaling and transpose
+ok 2 - LoRA BA scaling and transpose
+  ---
+  duration_ms: 6.159461
+  type: 'test'
+  ...
+# Subtest: safetensors export/import roundtrip
+ok 3 - safetensors export/import roundtrip
+  ---
+  duration_ms: 3.538822
+  type: 'test'
+  ...
+# Subtest: embedding parity and vector quantization
+ok 4 - embedding parity and vector quantization
+  ---
+  duration_ms: 2.352198
+  type: 'test'
+  ...
+# Subtest: DDIM reference math, seed and schedule
+ok 5 - DDIM reference math, seed and schedule
+  ---
+  duration_ms: 6.266486
+  type: 'test'
+  ...
+# Subtest: FK parent rotation and offsets
+ok 6 - FK parent rotation and offsets
+  ---
+  duration_ms: 0.743878
+  type: 'test'
+  ...
+# Subtest: vision model payload accepts image and rejects invalid data
+ok 7 - vision model payload accepts image and rejects invalid data
+  ---
+  duration_ms: 3.04486
+  type: 'test'
+  ...
+# Subtest: last-token pooling uses both padding orientations
+ok 8 - last-token pooling uses both padding orientations
+  ---
+  duration_ms: 7.511764
+  type: 'test'
+  ...
+# Subtest: float conversions and normalization
+ok 9 - float conversions and normalization
+  ---
+  duration_ms: 2.026059
+  type: 'test'
+  ...
+# Subtest: linear and layer norm
+ok 10 - linear and layer norm
+  ---
+  duration_ms: 0.679897
+  type: 'test'
+  ...
+# Subtest: safe tensor decoding
+ok 11 - safe tensor decoding
+  ---
+  duration_ms: 3.322943
+  type: 'test'
+  ...
+# Subtest: blank prompt zero and nonadapted provider rejected
+ok 12 - blank prompt zero and nonadapted provider rejected
+  ---
+  duration_ms: 16.035614
+  type: 'test'
+  ...
+# Subtest: corpus splits are deduplicated with no validation leakage
+ok 13 - corpus splits are deduplicated with no validation leakage
+  ---
+  duration_ms: 4.691228
+  type: 'test'
+  ...
+# Subtest: exact token buckets preserve indices
+ok 14 - exact token buckets preserve indices
+  ---
+  duration_ms: 1.299059
+  type: 'test'
+  ...
+# Teacher: 3/3
+# Subtest: teacher cache round trip
+ok 15 - teacher cache round trip
+  ---
+  duration_ms: 55.514659
+  type: 'test'
+  ...
+# Subtest: retrieval and MPJPE
+ok 16 - retrieval and MPJPE
+  ---
+  duration_ms: 4.543166
+  type: 'test'
+  ...
+# Subtest: HTTP dashboard, offline guard and vision proxy (mock upstream)
+ok 17 - HTTP dashboard, offline guard and vision proxy (mock upstream)
+  ---
+  duration_ms: 656.064127
+  type: 'test'
+  ...
+# Subtest: Three.js mannequin, clip playback, retarget and timeline edit
+ok 18 - Three.js mannequin, clip playback, retarget and timeline edit # SKIP npm dependencies not installed
+  ---
+  duration_ms: 2.027513
+  type: 'test'
+  ...
+# Subtest: GIF/video sampling preserves first and last and unique ordered indices
+ok 19 - GIF/video sampling preserves first and last and unique ordered indices
+  ---
+  duration_ms: 17.092789
+  type: 'test'
+  ...
+# Subtest: reference timing preserves nonuniform GIF intervals and still order
+ok 20 - reference timing preserves nonuniform GIF intervals and still order
+  ---
+  duration_ms: 0.701518
+  type: 'test'
+  ...
+# Subtest: landmark interchange guards and two actor order
+ok 21 - landmark interchange guards and two actor order
+  ---
+  duration_ms: 3.450723
+  type: 'test'
+  ...
+# Subtest: estimated landmark pose preserves bone lengths and finite unit rotations
+ok 22 - estimated landmark pose preserves bone lengths and finite unit rotations # SKIP npm dependencies not installed
+  ---
+  duration_ms: 0.360463
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 1594.251935
+
+Rust status: cargo/rustc not installed; Rust build, unit tests and HTTP contract not executed. Node server.js confirmed byte-identical to v1.5.

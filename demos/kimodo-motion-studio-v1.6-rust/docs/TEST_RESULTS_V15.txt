@@ -1,0 +1,148 @@
+
+> kimodo-motion-studio@1.5.0 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: LoRA BA scaling and transpose
+ok 1 - LoRA BA scaling and transpose
+  ---
+  duration_ms: 2.055435
+  type: 'test'
+  ...
+# Subtest: safetensors export/import roundtrip
+ok 2 - safetensors export/import roundtrip
+  ---
+  duration_ms: 0.964621
+  type: 'test'
+  ...
+# Subtest: embedding parity and vector quantization
+ok 3 - embedding parity and vector quantization
+  ---
+  duration_ms: 0.886863
+  type: 'test'
+  ...
+# Subtest: DDIM reference math, seed and schedule
+ok 4 - DDIM reference math, seed and schedule
+  ---
+  duration_ms: 1.338064
+  type: 'test'
+  ...
+# Subtest: FK parent rotation and offsets
+ok 5 - FK parent rotation and offsets
+  ---
+  duration_ms: 0.639553
+  type: 'test'
+  ...
+# Subtest: vision model payload accepts image and rejects invalid data
+ok 6 - vision model payload accepts image and rejects invalid data
+  ---
+  duration_ms: 0.496198
+  type: 'test'
+  ...
+# Subtest: last-token pooling uses both padding orientations
+ok 7 - last-token pooling uses both padding orientations
+  ---
+  duration_ms: 1.732245
+  type: 'test'
+  ...
+# Subtest: float conversions and normalization
+ok 8 - float conversions and normalization
+  ---
+  duration_ms: 0.382481
+  type: 'test'
+  ...
+# Subtest: linear and layer norm
+ok 9 - linear and layer norm
+  ---
+  duration_ms: 0.302294
+  type: 'test'
+  ...
+# Subtest: safe tensor decoding
+ok 10 - safe tensor decoding
+  ---
+  duration_ms: 0.416871
+  type: 'test'
+  ...
+# Subtest: blank prompt zero and nonadapted provider rejected
+ok 11 - blank prompt zero and nonadapted provider rejected
+  ---
+  duration_ms: 2.373832
+  type: 'test'
+  ...
+# Subtest: corpus splits are deduplicated with no validation leakage
+ok 12 - corpus splits are deduplicated with no validation leakage
+  ---
+  duration_ms: 0.702776
+  type: 'test'
+  ...
+# Subtest: exact token buckets preserve indices
+ok 13 - exact token buckets preserve indices
+  ---
+  duration_ms: 0.480089
+  type: 'test'
+  ...
+# Teacher: 3/3
+# Subtest: teacher cache round trip
+ok 14 - teacher cache round trip
+  ---
+  duration_ms: 20.102631
+  type: 'test'
+  ...
+# Subtest: retrieval and MPJPE
+ok 15 - retrieval and MPJPE
+  ---
+  duration_ms: 0.658424
+  type: 'test'
+  ...
+# Subtest: HTTP dashboard, offline guard and vision proxy (mock upstream)
+ok 16 - HTTP dashboard, offline guard and vision proxy (mock upstream)
+  ---
+  duration_ms: 183.765602
+  type: 'test'
+  ...
+# Subtest: Three.js mannequin, clip playback, retarget and timeline edit
+ok 17 - Three.js mannequin, clip playback, retarget and timeline edit # SKIP npm dependencies not installed
+  ---
+  duration_ms: 0.568272
+  type: 'test'
+  ...
+# Subtest: GIF/video sampling preserves first and last and unique ordered indices
+ok 18 - GIF/video sampling preserves first and last and unique ordered indices
+  ---
+  duration_ms: 3.477243
+  type: 'test'
+  ...
+# Subtest: reference timing preserves nonuniform GIF intervals and still order
+ok 19 - reference timing preserves nonuniform GIF intervals and still order
+  ---
+  duration_ms: 0.592933
+  type: 'test'
+  ...
+# Subtest: landmark interchange guards and two actor order
+ok 20 - landmark interchange guards and two actor order
+  ---
+  duration_ms: 1.158031
+  type: 'test'
+  ...
+# Subtest: estimated landmark pose preserves bone lengths and finite unit rotations
+ok 21 - estimated landmark pose preserves bone lengths and finite unit rotations # SKIP npm dependencies not installed
+  ---
+  duration_ms: 0.310406
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 2
+# todo 0
+# duration_ms 319.899041
+
+Additional environment checks:
+- All JS files: node --check passed.
+- npm install --ignore-scripts --no-audit --no-fund: blocked by registry DNS EAI_AGAIN.
+- HTTP server: localhost /api/config responded; mock proxy tests passed including SVG MIME and constrained-route offline guard.
+- Chromium UI smoke test: blocked at navigation by ERR_BLOCKED_BY_ADMINISTRATOR, including intercepted isolated route. No browser/GIF rendering test claimed.
+- No real provider calls or pose model downloads performed.
